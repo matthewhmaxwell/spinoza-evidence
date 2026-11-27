@@ -1,0 +1,531 @@
+{"code": "B1600", "act": "belittle", "target": "addressee", "strength": "marked", "confidence": "high", "note": "slave of Church, fear, superstition"}
+{"code": "B1601", "act": "none", "confidence": "high"}
+{"code": "B1602", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1603", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1604", "act": "none", "confidence": "moderate"}
+{"code": "B1605", "act": "none", "confidence": "high"}
+{"code": "B1606", "act": "none", "confidence": "high"}
+{"code": "B1607", "act": "none", "confidence": "moderate"}
+{"code": "B1608", "act": "argument", "target": "addressee", "confidence": "moderate", "note": "dismisses question as pointless"}
+{"code": "B1609", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1610", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "low", "note": "pity for addressee's errors"}
+{"code": "B1611", "act": "none", "confidence": "low"}
+{"code": "B1612", "act": "affirm", "target": "addressee", "confidence": "moderate"}
+{"code": "B1613", "act": "self", "confidence": "moderate"}
+{"code": "B1614", "act": "none", "confidence": "high"}
+{"code": "B1615", "act": "argument", "target": "group", "confidence": "moderate"}
+{"code": "B1616", "act": "argument", "target": "unclear", "confidence": "low"}
+{"code": "B1617", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "moderate", "note": "implies inattention"}
+{"code": "B1618", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B1619", "act": "none", "confidence": "high"}
+{"code": "B1620", "act": "none", "confidence": "moderate", "note": "report of another's view"}
+{"code": "B1621", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B1622", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B1623", "act": "none", "confidence": "moderate"}
+{"code": "B1624", "act": "none", "confidence": "high"}
+{"code": "B1625", "act": "none", "confidence": "moderate"}
+{"code": "B1626", "act": "none", "confidence": "moderate"}
+{"code": "B1627", "act": "none", "confidence": "high"}
+{"code": "B1628", "act": "affirm", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B1629", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B1630", "act": "self", "confidence": "moderate"}
+{"code": "B1631", "act": "none", "confidence": "high"}
+{"code": "B1632", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "moderate"}
+{"code": "B1633", "act": "none", "confidence": "high"}
+{"code": "B1634", "act": "none", "confidence": "high"}
+{"code": "B1635", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B1636", "act": "argument", "target": "unclear", "confidence": "low"}
+{"code": "B1637", "act": "none", "confidence": "moderate"}
+{"code": "B1638", "act": "none", "confidence": "high"}
+{"code": "B1639", "act": "none", "confidence": "high"}
+{"code": "B1640", "act": "argument", "target": "unclear", "confidence": "low"}
+{"code": "B1641", "act": "argument", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B1642", "act": "none", "confidence": "high"}
+{"code": "B1643", "act": "none", "confidence": "moderate"}
+{"code": "B1644", "act": "none", "confidence": "high"}
+{"code": "B1645", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "moderate", "note": "\"same old song of the Pharisees\""}
+{"code": "B1646", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "low", "note": "gentle reproach of diffidence"}
+{"code": "B1647", "act": "none", "confidence": "high"}
+{"code": "B1648", "act": "none", "confidence": "high"}
+{"code": "B1649", "act": "self", "confidence": "moderate"}
+{"code": "B1650", "act": "none", "confidence": "high"}
+{"code": "B1651", "act": "none", "confidence": "high"}
+{"code": "B1652", "act": "none", "confidence": "high"}
+{"code": "B1653", "act": "none", "confidence": "moderate"}
+{"code": "B1654", "act": "none", "confidence": "high"}
+{"code": "B1655", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1656", "act": "none", "confidence": "moderate"}
+{"code": "B1657", "act": "argument", "target": "third-party-person", "confidence": "low"}
+{"code": "B1658", "act": "none", "confidence": "high"}
+{"code": "B1659", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1660", "act": "none", "confidence": "high"}
+{"code": "B1661", "act": "argument", "target": "group", "confidence": "moderate"}
+{"code": "B1662", "act": "argument", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B1663", "act": "self", "confidence": "moderate"}
+{"code": "B1664", "act": "none", "confidence": "high"}
+{"code": "B1665", "act": "self", "confidence": "low"}
+{"code": "B1666", "act": "none", "confidence": "high"}
+{"code": "B1667", "act": "none", "confidence": "high"}
+{"code": "B1668", "act": "none", "confidence": "moderate"}
+{"code": "B1669", "act": "none", "confidence": "high"}
+{"code": "B1670", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B1671", "act": "belittle", "target": "group", "strength": "mild", "confidence": "moderate", "note": "\"superstitiously religious\""}
+{"code": "B1672", "act": "none", "confidence": "high"}
+{"code": "B1673", "act": "self", "confidence": "moderate"}
+{"code": "B1674", "act": "self", "confidence": "moderate"}
+{"code": "B1675", "act": "none", "confidence": "high"}
+{"code": "B1676", "act": "affirm", "target": "unclear", "confidence": "moderate"}
+{"code": "B1677", "act": "none", "confidence": "high"}
+{"code": "B1678", "act": "none", "confidence": "high"}
+{"code": "B1679", "act": "none", "confidence": "high"}
+{"code": "B1680", "act": "none", "confidence": "moderate"}
+{"code": "B1681", "act": "none", "confidence": "high"}
+{"code": "B1682", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1683", "act": "none", "confidence": "high"}
+{"code": "B1684", "act": "argument", "target": "group", "confidence": "low"}
+{"code": "B1685", "act": "none", "confidence": "moderate"}
+{"code": "B1686", "act": "none", "confidence": "high"}
+{"code": "B1687", "act": "none", "confidence": "high"}
+{"code": "B1688", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1689", "act": "affirm", "target": "unclear", "confidence": "moderate"}
+{"code": "B1690", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B1691", "act": "none", "confidence": "high"}
+{"code": "B1692", "act": "none", "confidence": "low", "note": "garbled"}
+{"code": "B1693", "act": "none", "confidence": "moderate"}
+{"code": "B1694", "act": "none", "confidence": "high"}
+{"code": "B1695", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B1696", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1697", "act": "belittle", "target": "third-party-person", "strength": "mild", "confidence": "moderate", "note": "\"forsooth\"; has not understood"}
+{"code": "B1698", "act": "self", "confidence": "high"}
+{"code": "B1699", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B1700", "act": "belittle", "target": "third-party-person", "strength": "mild", "confidence": "high", "note": "\"laboured under a prejudice\""}
+{"code": "B1701", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B1702", "act": "none", "confidence": "moderate"}
+{"code": "B1703", "act": "none", "confidence": "high"}
+{"code": "B1704", "act": "none", "confidence": "high"}
+{"code": "B1705", "act": "none", "confidence": "high"}
+{"code": "B1706", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1707", "act": "none", "confidence": "high"}
+{"code": "B1708", "act": "self", "confidence": "moderate"}
+{"code": "B1709", "act": "none", "confidence": "low"}
+{"code": "B1710", "act": "none", "confidence": "moderate"}
+{"code": "B1711", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "low", "note": "fancy, popular imagination"}
+{"code": "B1712", "act": "none", "confidence": "high"}
+{"code": "B1713", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B1714", "act": "affirm", "target": "addressee", "confidence": "high"}
+{"code": "B1715", "act": "none", "confidence": "moderate"}
+{"code": "B1716", "act": "belittle", "target": "group", "strength": "mild", "confidence": "high", "note": "common people accuse falsely"}
+{"code": "B1717", "act": "none", "confidence": "moderate"}
+{"code": "B1718", "act": "none", "confidence": "low"}
+{"code": "B1719", "act": "none", "confidence": "moderate"}
+{"code": "B1720", "act": "none", "confidence": "moderate"}
+{"code": "B1721", "act": "none", "confidence": "high"}
+{"code": "B1722", "act": "none", "confidence": "high"}
+{"code": "B1723", "act": "argument", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B1724", "act": "affirm", "target": "addressee", "confidence": "high"}
+{"code": "B1725", "act": "none", "confidence": "high"}
+{"code": "B1726", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "moderate", "note": "reproach of unfriendly reply"}
+{"code": "B1727", "act": "self", "confidence": "high"}
+{"code": "B1728", "act": "affirm", "target": "addressee", "confidence": "low"}
+{"code": "B1729", "act": "affirm", "target": "addressee", "confidence": "moderate"}
+{"code": "B1730", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "moderate"}
+{"code": "B1731", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B1732", "act": "none", "confidence": "moderate"}
+{"code": "B1733", "act": "none", "confidence": "high"}
+{"code": "B1734", "act": "none", "confidence": "moderate"}
+{"code": "B1735", "act": "belittle", "target": "addressee", "strength": "marked", "confidence": "high"}
+{"code": "B1736", "act": "self", "confidence": "high"}
+{"code": "B1737", "act": "none", "confidence": "high"}
+{"code": "B1738", "act": "self", "confidence": "moderate"}
+{"code": "B1739", "act": "none", "confidence": "moderate"}
+{"code": "B1740", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "moderate", "note": "beyond bounds of courtesy"}
+{"code": "B1741", "act": "none", "confidence": "moderate"}
+{"code": "B1742", "act": "argument", "target": "group", "confidence": "moderate"}
+{"code": "B1743", "act": "argument", "target": "third-party-person", "confidence": "low"}
+{"code": "B1744", "act": "none", "confidence": "high"}
+{"code": "B1745", "act": "affirm", "target": "addressee", "confidence": "moderate"}
+{"code": "B1746", "act": "none", "confidence": "high"}
+{"code": "B1747", "act": "none", "confidence": "high"}
+{"code": "B1748", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1749", "act": "none", "confidence": "low"}
+{"code": "B1750", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1751", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "moderate", "note": "others far ahead of you in learning and life"}
+{"code": "B1752", "act": "returned", "target": "addressee", "confidence": "high"}
+{"code": "B1753", "act": "self", "confidence": "moderate"}
+{"code": "B1754", "act": "none", "confidence": "moderate"}
+{"code": "B1755", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B1756", "act": "none", "confidence": "high"}
+{"code": "B1757", "act": "none", "confidence": "high"}
+{"code": "B1758", "act": "none", "confidence": "high"}
+{"code": "B1759", "act": "none", "confidence": "high"}
+{"code": "B1760", "act": "argument", "target": "unclear", "confidence": "low"}
+{"code": "B1761", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "low", "note": "theologizing not philosophizing"}
+{"code": "B1762", "act": "affirm", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B1763", "act": "none", "confidence": "high"}
+{"code": "B1764", "act": "self", "confidence": "low"}
+{"code": "B1765", "act": "belittle", "target": "third-party-person", "strength": "marked", "confidence": "moderate", "note": "foolishly, Aesop's goat"}
+{"code": "B1766", "act": "none", "confidence": "high"}
+{"code": "B1767", "act": "none", "confidence": "high"}
+{"code": "B1768", "act": "none", "confidence": "moderate"}
+{"code": "B1769", "act": "argument", "target": "addressee", "confidence": "low"}
+{"code": "B1770", "act": "none", "confidence": "high"}
+{"code": "B1771", "act": "none", "confidence": "low"}
+{"code": "B1772", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "moderate", "note": "\"pervert others\""}
+{"code": "B1773", "act": "self", "confidence": "high"}
+{"code": "B1774", "act": "none", "confidence": "moderate"}
+{"code": "B1775", "act": "argument", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B1776", "act": "belittle", "target": "group", "strength": "mild", "confidence": "low", "note": "sarcasm at detractors"}
+{"code": "B1777", "act": "none", "confidence": "high"}
+{"code": "B1778", "act": "none", "confidence": "high"}
+{"code": "B1779", "act": "none", "confidence": "high"}
+{"code": "B1780", "act": "none", "confidence": "high"}
+{"code": "B1781", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1782", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1783", "act": "none", "confidence": "high"}
+{"code": "B1784", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B1785", "act": "none", "confidence": "moderate"}
+{"code": "B1786", "act": "none", "confidence": "high"}
+{"code": "B1787", "act": "belittle", "target": "group", "strength": "marked", "confidence": "high", "note": "heretics blind, foolish, insane, arrogant"}
+{"code": "B1788", "act": "none", "confidence": "high"}
+{"code": "B1789", "act": "none", "confidence": "high"}
+{"code": "B1790", "act": "belittle", "target": "group", "strength": "mild", "confidence": "moderate", "note": "nation's motives"}
+{"code": "B1791", "act": "none", "confidence": "high"}
+{"code": "B1792", "act": "belittle", "target": "third-party-person", "strength": "mild", "confidence": "moderate"}
+{"code": "B1793", "act": "none", "confidence": "high"}
+{"code": "B1794", "act": "none", "confidence": "high"}
+{"code": "B1795", "act": "none", "confidence": "high"}
+{"code": "B1796", "act": "none", "confidence": "moderate"}
+{"code": "B1797", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B1798", "act": "affirm", "target": "addressee", "confidence": "moderate"}
+{"code": "B1799", "act": "none", "confidence": "high"}
+{"code": "B1800", "act": "belittle", "target": "third-party-person", "strength": "marked", "confidence": "high", "note": "ignorant boldest; smile"}
+{"code": "B1801", "act": "none", "confidence": "high"}
+{"code": "B1802", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1803", "act": "none", "confidence": "high"}
+{"code": "B1804", "act": "argument", "target": "group", "confidence": "moderate", "note": "doctrine called absurd, not persons"}
+{"code": "B1805", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B1806", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "moderate", "note": "neglected the principal point"}
+{"code": "B1807", "act": "none", "confidence": "high"}
+{"code": "B1808", "act": "belittle", "target": "addressee", "strength": "marked", "confidence": "high"}
+{"code": "B1809", "act": "none", "confidence": "moderate"}
+{"code": "B1810", "act": "returned", "target": "addressee", "confidence": "low", "note": "relays other's charges against him"}
+{"code": "B1811", "act": "none", "confidence": "high"}
+{"code": "B1812", "act": "none", "confidence": "moderate"}
+{"code": "B1813", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1814", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B1815", "act": "none", "confidence": "low"}
+{"code": "B1816", "act": "none", "confidence": "high"}
+{"code": "B1817", "act": "none", "confidence": "high"}
+{"code": "B1818", "act": "none", "confidence": "high"}
+{"code": "B1819", "act": "none", "confidence": "high"}
+{"code": "B1820", "act": "none", "confidence": "high"}
+{"code": "B1821", "act": "none", "confidence": "high"}
+{"code": "B1822", "act": "affirm", "target": "addressee", "confidence": "moderate"}
+{"code": "B1823", "act": "none", "confidence": "moderate"}
+{"code": "B1824", "act": "belittle", "target": "addressee", "strength": "marked", "confidence": "high"}
+{"code": "B1825", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1826", "act": "argument", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B1827", "act": "none", "confidence": "high"}
+{"code": "B1828", "act": "argument", "target": "third-party-person", "confidence": "low"}
+{"code": "B1829", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B1830", "act": "none", "confidence": "high"}
+{"code": "B1831", "act": "none", "confidence": "high"}
+{"code": "B1832", "act": "argument", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B1833", "act": "argument", "target": "addressee", "confidence": "low"}
+{"code": "B1834", "act": "belittle", "target": "group", "strength": "mild", "confidence": "moderate", "note": "if they had only paid attention"}
+{"code": "B1835", "act": "none", "confidence": "high"}
+{"code": "B1836", "act": "affirm", "target": "group", "confidence": "high"}
+{"code": "B1837", "act": "none", "confidence": "moderate"}
+{"code": "B1838", "act": "none", "confidence": "high"}
+{"code": "B1839", "act": "none", "confidence": "high"}
+{"code": "B1840", "act": "affirm", "target": "group", "confidence": "moderate"}
+{"code": "B1841", "act": "self", "confidence": "high"}
+{"code": "B1842", "act": "affirm", "target": "addressee", "confidence": "moderate"}
+{"code": "B1843", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "moderate", "note": "little care; ignorant of faith's certainty"}
+{"code": "B1844", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1845", "act": "affirm", "target": "addressee", "confidence": "high"}
+{"code": "B1846", "act": "none", "confidence": "low"}
+{"code": "B1847", "act": "none", "confidence": "high"}
+{"code": "B1848", "act": "belittle", "target": "group", "strength": "marked", "confidence": "low", "note": "close ears; faith in old women"}
+{"code": "B1849", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1850", "act": "none", "confidence": "moderate"}
+{"code": "B1851", "act": "self", "confidence": "moderate"}
+{"code": "B1852", "act": "returned", "target": "unclear", "confidence": "low", "note": "answers charge by restating his position"}
+{"code": "B1853", "act": "none", "confidence": "high"}
+{"code": "B1854", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1855", "act": "none", "confidence": "moderate"}
+{"code": "B1856", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B1857", "act": "none", "confidence": "high"}
+{"code": "B1858", "act": "none", "confidence": "high"}
+{"code": "B1859", "act": "none", "confidence": "moderate"}
+{"code": "B1860", "act": "affirm", "target": "addressee", "confidence": "high"}
+{"code": "B1861", "act": "none", "confidence": "high"}
+{"code": "B1862", "act": "none", "confidence": "high"}
+{"code": "B1863", "act": "none", "confidence": "high"}
+{"code": "B1864", "act": "none", "confidence": "high"}
+{"code": "B1865", "act": "none", "confidence": "moderate"}
+{"code": "B1866", "act": "none", "confidence": "moderate"}
+{"code": "B1867", "act": "none", "confidence": "high"}
+{"code": "B1868", "act": "none", "confidence": "moderate"}
+{"code": "B1869", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1870", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B1871", "act": "belittle", "target": "group", "strength": "mild", "confidence": "moderate", "note": "theologians intriguing"}
+{"code": "B1872", "act": "none", "confidence": "high"}
+{"code": "B1873", "act": "affirm", "target": "addressee", "confidence": "high"}
+{"code": "B1874", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1875", "act": "argument", "target": "third-party-person", "confidence": "low"}
+{"code": "B1876", "act": "none", "confidence": "moderate"}
+{"code": "B1877", "act": "none", "confidence": "high"}
+{"code": "B1878", "act": "self", "confidence": "high"}
+{"code": "B1879", "act": "none", "confidence": "moderate"}
+{"code": "B1880", "act": "none", "confidence": "low"}
+{"code": "B1881", "act": "none", "confidence": "high"}
+{"code": "B1882", "act": "none", "confidence": "moderate"}
+{"code": "B1883", "act": "none", "confidence": "high"}
+{"code": "B1884", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1885", "act": "affirm", "target": "addressee", "confidence": "moderate"}
+{"code": "B1886", "act": "none", "confidence": "moderate"}
+{"code": "B1887", "act": "none", "confidence": "moderate"}
+{"code": "B1888", "act": "none", "confidence": "high"}
+{"code": "B1889", "act": "none", "confidence": "high"}
+{"code": "B1890", "act": "none", "confidence": "moderate"}
+{"code": "B1891", "act": "argument", "target": "unclear", "confidence": "low"}
+{"code": "B1892", "act": "self", "confidence": "moderate"}
+{"code": "B1893", "act": "belittle", "target": "group", "strength": "mild", "confidence": "moderate", "note": "those who obey God slavishly"}
+{"code": "B1894", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B1895", "act": "none", "confidence": "high"}
+{"code": "B1896", "act": "none", "confidence": "high"}
+{"code": "B1897", "act": "affirm", "target": "addressee", "confidence": "moderate"}
+{"code": "B1898", "act": "none", "confidence": "high"}
+{"code": "B1899", "act": "self", "confidence": "moderate"}
+{"code": "B1900", "act": "self", "confidence": "moderate"}
+{"code": "B1901", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1902", "act": "affirm", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B1903", "act": "none", "confidence": "high"}
+{"code": "B1904", "act": "argument", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B1905", "act": "none", "confidence": "moderate"}
+{"code": "B1906", "act": "none", "confidence": "moderate"}
+{"code": "B1907", "act": "belittle", "target": "group", "strength": "mild", "confidence": "high", "note": "soldiers' courage brutish"}
+{"code": "B1908", "act": "none", "confidence": "moderate"}
+{"code": "B1909", "act": "none", "confidence": "high"}
+{"code": "B1910", "act": "none", "confidence": "high"}
+{"code": "B1911", "act": "none", "confidence": "high"}
+{"code": "B1912", "act": "belittle", "target": "addressee", "strength": "marked", "confidence": "high"}
+{"code": "B1913", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B1914", "act": "none", "confidence": "high"}
+{"code": "B1915", "act": "none", "confidence": "high"}
+{"code": "B1916", "act": "none", "confidence": "moderate"}
+{"code": "B1917", "act": "none", "confidence": "high"}
+{"code": "B1918", "act": "none", "confidence": "high"}
+{"code": "B1919", "act": "self", "confidence": "low", "note": "playful complaint of friend's neglect"}
+{"code": "B1920", "act": "none", "confidence": "moderate"}
+{"code": "B1921", "act": "argument", "target": "addressee", "confidence": "moderate", "note": "principles called false, rash, absurd"}
+{"code": "B1922", "act": "none", "confidence": "moderate"}
+{"code": "B1923", "act": "argument", "target": "third-party-person", "confidence": "low"}
+{"code": "B1924", "act": "none", "confidence": "high"}
+{"code": "B1925", "act": "none", "confidence": "high"}
+{"code": "B1926", "act": "none", "confidence": "high"}
+{"code": "B1927", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1928", "act": "self", "confidence": "moderate"}
+{"code": "B1929", "act": "none", "confidence": "high"}
+{"code": "B1930", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1931", "act": "none", "confidence": "moderate"}
+{"code": "B1932", "act": "argument", "target": "addressee", "confidence": "moderate", "note": "sarcasm aimed at the belief"}
+{"code": "B1933", "act": "none", "confidence": "high"}
+{"code": "B1934", "act": "none", "confidence": "high"}
+{"code": "B1935", "act": "none", "confidence": "moderate"}
+{"code": "B1936", "act": "none", "confidence": "high"}
+{"code": "B1937", "act": "none", "confidence": "high"}
+{"code": "B1938", "act": "none", "confidence": "high"}
+{"code": "B1939", "act": "affirm", "target": "addressee", "confidence": "low"}
+{"code": "B1940", "act": "none", "confidence": "high"}
+{"code": "B1941", "act": "none", "confidence": "moderate"}
+{"code": "B1942", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B1943", "act": "none", "confidence": "moderate"}
+{"code": "B1944", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1945", "act": "none", "confidence": "low"}
+{"code": "B1946", "act": "argument", "target": "third-party-person", "confidence": "high"}
+{"code": "B1947", "act": "none", "confidence": "moderate"}
+{"code": "B1948", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B1949", "act": "none", "confidence": "high"}
+{"code": "B1950", "act": "none", "confidence": "high"}
+{"code": "B1951", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1952", "act": "none", "confidence": "moderate"}
+{"code": "B1953", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B1954", "act": "none", "confidence": "high"}
+{"code": "B1955", "act": "none", "confidence": "high"}
+{"code": "B1956", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1957", "act": "affirm", "target": "addressee", "confidence": "high"}
+{"code": "B1958", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1959", "act": "argument", "target": "addressee", "confidence": "low"}
+{"code": "B1960", "act": "argument", "target": "addressee", "confidence": "moderate", "note": "dismisses answer, not person"}
+{"code": "B1961", "act": "argument", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B1962", "act": "none", "confidence": "high"}
+{"code": "B1963", "act": "affirm", "target": "addressee", "confidence": "high"}
+{"code": "B1964", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B1965", "act": "none", "confidence": "moderate", "note": "reports others' objections"}
+{"code": "B1966", "act": "none", "confidence": "high"}
+{"code": "B1967", "act": "none", "confidence": "high"}
+{"code": "B1968", "act": "none", "confidence": "moderate"}
+{"code": "B1969", "act": "affirm", "target": "addressee", "confidence": "moderate"}
+{"code": "B1970", "act": "none", "confidence": "moderate"}
+{"code": "B1971", "act": "self", "confidence": "moderate"}
+{"code": "B1972", "act": "none", "confidence": "moderate"}
+{"code": "B1973", "act": "argument", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B1974", "act": "none", "confidence": "high"}
+{"code": "B1975", "act": "none", "confidence": "high"}
+{"code": "B1976", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1977", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1978", "act": "none", "confidence": "low"}
+{"code": "B1979", "act": "none", "confidence": "high"}
+{"code": "B1980", "act": "none", "confidence": "high"}
+{"code": "B1981", "act": "none", "confidence": "high"}
+{"code": "B1982", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1983", "act": "none", "confidence": "high"}
+{"code": "B1984", "act": "none", "confidence": "high"}
+{"code": "B1985", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B1986", "act": "returned", "target": "addressee", "confidence": "low", "note": "possibly ironic concession"}
+{"code": "B1987", "act": "argument", "target": "third-party-person", "confidence": "low"}
+{"code": "B1988", "act": "affirm", "target": "addressee", "confidence": "high"}
+{"code": "B1989", "act": "none", "confidence": "high"}
+{"code": "B1990", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B1991", "act": "none", "confidence": "high"}
+{"code": "B1992", "act": "self", "confidence": "high"}
+{"code": "B1993", "act": "none", "confidence": "high"}
+{"code": "B1994", "act": "none", "confidence": "moderate"}
+{"code": "B1995", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1996", "act": "belittle", "target": "group", "strength": "mild", "confidence": "high", "note": "boast with arrogance"}
+{"code": "B1997", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1998", "act": "none", "confidence": "high"}
+{"code": "B1999", "act": "self", "confidence": "moderate"}
+{"code": "B2000", "act": "none", "confidence": "high"}
+{"code": "B2001", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B2002", "act": "belittle", "target": "third-party-person", "strength": "mild", "confidence": "moderate", "note": "book not worth answering"}
+{"code": "B2003", "act": "none", "confidence": "high"}
+{"code": "B2004", "act": "none", "confidence": "moderate"}
+{"code": "B2005", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B2006", "act": "none", "confidence": "high"}
+{"code": "B2007", "act": "none", "confidence": "high"}
+{"code": "B2008", "act": "none", "confidence": "high"}
+{"code": "B2009", "act": "argument", "target": "third-party-person", "confidence": "high"}
+{"code": "B2010", "act": "none", "confidence": "moderate"}
+{"code": "B2011", "act": "none", "confidence": "high"}
+{"code": "B2012", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B2013", "act": "none", "confidence": "moderate"}
+{"code": "B2014", "act": "affirm", "target": "addressee", "confidence": "moderate"}
+{"code": "B2015", "act": "none", "confidence": "high"}
+{"code": "B2016", "act": "none", "confidence": "high"}
+{"code": "B2017", "act": "none", "confidence": "high"}
+{"code": "B2018", "act": "none", "confidence": "high"}
+{"code": "B2019", "act": "self", "confidence": "high"}
+{"code": "B2020", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B2021", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "moderate", "note": "turned souls from God"}
+{"code": "B2022", "act": "affirm", "target": "group", "confidence": "moderate"}
+{"code": "B2023", "act": "none", "confidence": "high"}
+{"code": "B2024", "act": "affirm", "target": "third-party-person", "confidence": "high"}
+{"code": "B2025", "act": "none", "confidence": "high"}
+{"code": "B2026", "act": "none", "confidence": "high"}
+{"code": "B2027", "act": "none", "confidence": "high"}
+{"code": "B2028", "act": "none", "confidence": "high"}
+{"code": "B2029", "act": "none", "confidence": "moderate"}
+{"code": "B2030", "act": "affirm", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B2031", "act": "none", "confidence": "high"}
+{"code": "B2032", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B2033", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B2034", "act": "none", "confidence": "high"}
+{"code": "B2035", "act": "none", "confidence": "high"}
+{"code": "B2036", "act": "none", "confidence": "moderate"}
+{"code": "B2037", "act": "affirm", "target": "unclear", "confidence": "moderate"}
+{"code": "B2038", "act": "none", "confidence": "high"}
+{"code": "B2039", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B2040", "act": "none", "confidence": "high"}
+{"code": "B2041", "act": "none", "confidence": "high"}
+{"code": "B2042", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "high", "note": "perversely misunderstand"}
+{"code": "B2043", "act": "belittle", "target": "third-party-person", "strength": "mild", "confidence": "high", "note": "boyish, puerile faults; fond of him"}
+{"code": "B2044", "act": "none", "confidence": "high"}
+{"code": "B2045", "act": "belittle", "target": "group", "strength": "mild", "confidence": "low", "note": "the ungodly as tools"}
+{"code": "B2046", "act": "none", "confidence": "high"}
+{"code": "B2047", "act": "none", "confidence": "high"}
+{"code": "B2048", "act": "none", "confidence": "high"}
+{"code": "B2049", "act": "none", "confidence": "moderate"}
+{"code": "B2050", "act": "none", "confidence": "high"}
+{"code": "B2051", "act": "argument", "target": "group", "confidence": "low"}
+{"code": "B2052", "act": "none", "confidence": "high"}
+{"code": "B2053", "act": "none", "confidence": "high"}
+{"code": "B2054", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B2055", "act": "argument", "target": "addressee", "confidence": "low"}
+{"code": "B2056", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B2057", "act": "argument", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B2058", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B2059", "act": "none", "confidence": "high"}
+{"code": "B2060", "act": "self", "confidence": "moderate"}
+{"code": "B2061", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B2062", "act": "none", "confidence": "high"}
+{"code": "B2063", "act": "argument", "target": "group", "confidence": "low"}
+{"code": "B2064", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "high", "note": "no proof avails with you"}
+{"code": "B2065", "act": "none", "confidence": "low"}
+{"code": "B2066", "act": "self", "confidence": "moderate"}
+{"code": "B2067", "act": "none", "confidence": "high"}
+{"code": "B2068", "act": "argument", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B2069", "act": "none", "confidence": "high"}
+{"code": "B2070", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B2071", "act": "none", "confidence": "high"}
+{"code": "B2072", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B2073", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B2074", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B2075", "act": "none", "confidence": "high"}
+{"code": "B2076", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B2077", "act": "argument", "target": "addressee", "confidence": "low"}
+{"code": "B2078", "act": "belittle", "target": "group", "strength": "marked", "confidence": "moderate", "note": "mockery of ghost-seers"}
+{"code": "B2079", "act": "none", "confidence": "high"}
+{"code": "B2080", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B2081", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B2082", "act": "none", "confidence": "high"}
+{"code": "B2083", "act": "none", "confidence": "high"}
+{"code": "B2084", "act": "none", "confidence": "high"}
+{"code": "B2085", "act": "none", "confidence": "high"}
+{"code": "B2086", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "low", "note": "\"this darkness\" amid praise"}
+{"code": "B2087", "act": "none", "confidence": "high"}
+{"code": "B2088", "act": "none", "confidence": "high"}
+{"code": "B2089", "act": "self", "confidence": "high"}
+{"code": "B2090", "act": "self", "confidence": "high"}
+{"code": "B2091", "act": "none", "confidence": "high"}
+{"code": "B2092", "act": "none", "confidence": "high"}
+{"code": "B2093", "act": "none", "confidence": "high"}
+{"code": "B2094", "act": "none", "confidence": "high"}
+{"code": "B2095", "act": "none", "confidence": "high"}
+{"code": "B2096", "act": "none", "confidence": "moderate"}
+{"code": "B2097", "act": "affirm", "target": "addressee", "confidence": "moderate"}
+{"code": "B2098", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "low", "note": "\"this darkness\" amid affection"}
+{"code": "B2099", "act": "none", "confidence": "high"}
+{"code": "B2100", "act": "none", "confidence": "high"}
+{"code": "B2101", "act": "argument", "target": "addressee", "confidence": "low", "note": "praise plus disagreement"}
+{"code": "B2102", "act": "argument", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B2103", "act": "argument", "target": "addressee", "confidence": "high"}
+{"code": "B2104", "act": "returned", "target": "addressee", "confidence": "moderate"}
+{"code": "B2105", "act": "none", "confidence": "high"}
+{"code": "B2106", "act": "none", "confidence": "high"}
+{"code": "B2107", "act": "self", "confidence": "moderate"}
+{"code": "B2108", "act": "none", "confidence": "high"}
+{"code": "B2109", "act": "none", "confidence": "high"}
+{"code": "B2110", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B2111", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B2112", "act": "argument", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B2113", "act": "none", "confidence": "high"}
+{"code": "B2114", "act": "argument", "target": "unclear", "confidence": "moderate"}
+{"code": "B2115", "act": "none", "confidence": "high"}
+{"code": "B2116", "act": "argument", "target": "third-party-person", "confidence": "moderate"}
+{"code": "B2117", "act": "none", "confidence": "high"}
+{"code": "B2118", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "moderate", "note": "preconceived opinion proverb"}
+{"code": "B2119", "act": "none", "confidence": "moderate"}
+{"code": "B2120", "act": "belittle", "target": "group", "strength": "mild", "confidence": "low", "note": "paraleipsis on priests' vices"}
+{"code": "B2121", "act": "belittle", "target": "group", "strength": "mild", "confidence": "low", "note": "\"pertinacity\" of rival witnesses"}
+{"code": "B2122", "act": "none", "confidence": "high"}
+{"code": "B2123", "act": "none", "confidence": "high"}
+{"code": "B2124", "act": "none", "confidence": "high"}
+{"code": "B2125", "act": "none", "confidence": "moderate"}
+{"code": "B2126", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B2127", "act": "none", "confidence": "high"}
+{"code": "B2128", "act": "argument", "target": "addressee", "confidence": "high", "note": "answers called absurd"}
+{"code": "B2129", "act": "none", "confidence": "moderate"}
+{"code": "B2130", "act": "none", "confidence": "high"}

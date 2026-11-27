@@ -1,0 +1,815 @@
+{
+ "problems": [
+  "ep002.md: dropped fragment <5 words: 'makes assertions.'",
+  "ep006.md: dropped fragment <5 words: 'who am Yours entirely'",
+  "ep012.md: dropped fragment <5 words: 'is rapidly approaching.'",
+  "ep017.md: dropped fragment <5 words: 'This'",
+  "ep019.md: dropped fragment <5 words: 'You'",
+  "ep021.md: dropped fragment <5 words: 'So far as I'",
+  "ep023.md: dropped fragment <5 words: 'But you'",
+  "ep026.md: ledger L0392 and L0393 overlap; both kept as units",
+  "ep027.md: dropped fragment <5 words: 'And therefore I could'",
+  "ep028.md: dropped fragment <5 words: 'I found you'",
+  "ep030.md: dropped fragment <5 words: '. . .'",
+  "ep030.md: dropped fragment <5 words: 'mind.'",
+  "ep047.md: dropped fragment <5 words: 'established Religion.'",
+  "ep050.md: dropped fragment <5 words: 'Farewell.'",
+  "ep051.md: dropped fragment <5 words: 'Farewell.'",
+  "ep061.md: dropped fragment <5 words: 'London, 8 June 1675.'",
+  "ep068.md: dropped fragment <5 words: 'Farewell.'",
+  "ep073.md: dropped fragment <5 words: 'Farewell.'",
+  "ep076.md: dropped fragment <5 words: 'Farewell, etc.'",
+  "ep079.md: dropped fragment <5 words: 'London, ii February 1676.'",
+  "ep080.md: dropped fragment <5 words: 'Farewell.'",
+  "ep084.md: dropped fragment <5 words: 'And so, farewell, etc.'",
+  "L0724 (G_nachrichten_01-38.md, other translation) mapped to ep053.md passage (word overlap 0.68)",
+  "L0725 (G_nachrichten_01-38.md, other translation) mapped to ep053.md passage (word overlap 0.38)",
+  "L0726 (G_nachrichten_01-38.md, other translation) mapped to ep053.md passage (word overlap 0.50)",
+  "L0897 (04_elwes_chief_works_vol1_ttp_tp_1891_OCR.txt, other translation) mapped to ep084.md passage (word overlap 0.75)",
+  "L0898 (04_elwes_chief_works_vol1_ttp_tp_1891_OCR.txt, other translation) mapped to ep084.md passage (word overlap 0.60)"
+ ],
+ "cleanlog": {
+  "ep001.md": [
+   "drop junk: LETTER I",
+   "drop junk: HENRY OLDENBURG",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: Very illustrious Sir, honoured Friend,",
+   "drop tail: London"
+  ],
+  "ep002.md": [
+   "drop junk: LETTER II",
+   "drop junk: B. d. S.",
+   "drop junk: Mr. HENRY OLDENBURG",
+   "drop editor/citation note: * See Ethics, Part I, from the beginning up to Proposition I",
+   "drop junk: 7 ^",
+   "drop junk: i 6 6 i",
+   "drop bracket: [Rhynsburg, September 1661.]",
+   "drop head: To the Very Noble and Learned",
+   "drop head: Reply to the Preceding.",
+   "drop head: Very illustrious Sir,"
+  ],
+  "ep003.md": [
+   "drop junk: LETTER III",
+   "drop junk: HENRY OLDENBURG",
+   "drop junk: 7 °",
+   "drop junk: HENRY OLDENBURG.",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: Reply to the Preceding .",
+   "drop head: Excellent Sir, and dearest Friend,"
+  ],
+  "ep004.md": [
+   "drop junk: LETTER IV",
+   "drop junk: B. d. S.",
+   "drop junk: Mr. HENRY OLDENBURG",
+   "drop bracket: [Rhynsburg, October 1661.]",
+   "drop head: To the Very Noble and Learned",
+   "drop head: Reply to the Preceding .",
+   "drop head: Very illustrious Sir,",
+   "drop tail: The second Proposition"
+  ],
+  "ep005.md": [
+   "drop junk: LETTER V",
+   "drop junk: HENRY OLDENBURG",
+   "drop junk: HENRY OLDENBURG.",
+   "drop junk: ii",
+   "drop junk: Oct. 1661 .",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: Reply to the Preceding.",
+   "drop head: Much Honoured Friend,"
+  ],
+  "ep006.md": [
+   "drop junk: LETTER VI",
+   "drop junk: B. d. S.",
+   "drop junk: Mr. HENRY OLDENBURG.",
+   "drop editor/citation note: *",
+   "drop junk: SO.",
+   "drop junk: on",
+   "drop junk: a",
+   "drop junk: r",
+   "drop junk: B",
+   "drop junk: A",
+   "drop junk: 9°",
+   "drop junk: I 6 6 2",
+   "drop junk: we",
+   "drop junk: as",
+   "drop junk: as",
+   "drop junk: G",
+   "drop junk: It",
+   "drop junk: BENEDICTUS SPINOZA.",
+   "drop bracket: [Rhynsburg, April 1662.]",
+   "drop head: To the Very Noble and Learned",
+   "drop head: Reply to the Preceding.",
+   "drop head: Containing Comments on the Book of the Most Noble",
+   "drop head: Robert Boyle, on Nitre, Fluidity, and Firmness.",
+   "drop head: Very illustrious Sir,"
+  ],
+  "ep007.md": [
+   "drop junk: LETTER VII",
+   "drop junk: HENRY OLDENBURG",
+   "drop junk: on",
+   "drop junk: on",
+   "drop junk: as",
+   "drop junk: no",
+   "drop junk: HENRY OLDENBURG.",
+   "drop bracket: [London, July 1662.]",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: Reply to the Preceding."
+  ],
+  "ep008.md": [
+   "drop junk: LETTER VIII",
+   "drop junk: SIMON DE VRIES",
+   "drop junk: cr",
+   "drop junk: fc>",
+   "drop junk: S. J. D’VRIES.",
+   "drop junk: at",
+   "drop junk: 1663.",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: Most upright Friend,"
+  ],
+  "ep009.md": [
+   "drop junk: LETTER IX",
+   "drop junk: B. d. S.",
+   "drop junk: 6 6 3",
+   "drop bracket: [Rhynsburg, March 1663.]",
+   "drop head: To the Very Learned Young Man SIMON DE VRIES.",
+   "drop head: Reply to the Preceding.",
+   "drop head: (On the Nature of Definition and Axiom.)",
+   "drop head: Honoured Friend,"
+  ],
+  "ep010.md": [
+   "drop junk: LETTER X",
+   "drop junk: B. d. S.",
+   "drop bracket: [Rhynsburg, about March 1663.]",
+   "drop head: To the Most Learned Young Man SIMON DE VRIES",
+   "drop head: Honoured Friend,"
+  ],
+  "ep011.md": [
+   "drop junk: LETTER XI",
+   "drop junk: HENRY OLDENBURG",
+   "drop junk: IIO",
+   "drop junk: hi",
+   "drop junk: on",
+   "drop junk: HENRY OLDENBURG.",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: Reply to Letter VI.",
+   "drop head: Most excellent Sir, dearest Friend,",
+   "drop head: I could produce many excuses for my long",
+   "drop tail: Most excellent Sir, Yours entirely London, 3 April 1663."
+  ],
+  "ep012.md": [
+   "drop junk: LETTER XII",
+   "drop junk: B. d. S.",
+   "drop junk: LUDOVICUS MEYER, P.M.Q.D.",
+   "drop junk: MEYER",
+   "drop junk: XII — TO MEYER",
+   "drop junk: LETTER",
+   "drop junk: I'UI",
+   "drop junk: A",
+   "drop junk: C",
+   "drop junk: D",
+   "drop junk: MEYER",
+   "drop junk: B. d. S.",
+   "drop head: To the Very Learned and Very Expert",
+   "drop head: (On the Nature of the Infinite.)",
+   "drop head: Distinguished Friend,",
+   "drop tail: Rhynsburg, 20 April 1663.",
+   "drop tail: That is all. Farewell and remember me, who am, etc."
+  ],
+  "ep013.md": [
+   "drop junk: LETTER XIII",
+   "drop junk: Mr. HENRY OLDENBURG.",
+   "drop junk: VOORBURG",
+   "drop head: To the Very Noble and Learned",
+   "drop head: Keply to letter XI.",
+   "drop head: Most Noble Sir",
+   "drop tail: July 1663 ."
+  ],
+  "ep014.md": [
+   "drop junk: LETTER XIV",
+   "drop junk: HENRY OLDENBURG",
+   "drop editor/citation note: *7",
+   "drop junk: A",
+   "drop junk: B",
+   "drop junk: HENRY OLDENBURG.",
+   "drop head: To the Very Illustrious Mr. B. d. S",
+   "drop head: Most illustrious Sir, much honoured Friend,",
+   "drop tail: Your most devoted and most friendly London, 31 July 1663"
+  ],
+  "ep015.md": [
+   "drop junk: LETTER XV",
+   "drop junk: B. de SPINOZA",
+   "drop junk: B. de SPINOZA.",
+   "drop junk: i35",
+   "drop head: Offers Cordial Greetings to Mr. LUDOVICUS MEYER",
+   "drop head: Dearest Friend"
+  ],
+  "ep016.md": [
+   "drop junk: LETTER XVI",
+   "drop junk: HENRY OLDENBURG",
+   "drop junk: /",
+   "drop junk: yt",
+   "drop junk: aU**",
+   "drop junk: YeJi'",
+   "drop junk: tl",
+   "drop junk: a",
+   "drop junk: I • 4 **-*+%",
+   "drop junk: t",
+   "drop junk: > <j>",
+   "drop junk: J'T' *>",
+   "drop junk: by",
+   "drop junk: H !",
+   "drop junk: n i",
+   "drop junk: ? * ?",
+   "drop junk: /%>**&***£;",
+   "drop junk: ^ /ZZ>",
+   "drop editor/citation note: *",
+   "drop junk: 7 y£",
+   "drop junk: A",
+   "drop junk: >1",
+   "drop junk: /",
+   "drop junk: ih",
+   "drop junk: / *",
+   "drop junk: a",
+   "drop junk: fc/ .",
+   "drop junk: o />",
+   "drop junk: r/~?^i rC&)* •&'£?(*",
+   "drop junk: J*<",
+   "drop junk: • <",
+   "drop junk: ft '",
+   "drop junk: %",
+   "drop junk: A/-?#/■&>?$ •",
+   "drop junk: ix/?i",
+   "drop junk: A",
+   "drop junk: FACSIMILE OF LETTER XV WITHOUT THE P.S.",
+   "drop junk: U7",
+   "drop junk: I am",
+   "drop junk: HENRY OLDENBURG",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: Excellent Sir and most honoured Friend,"
+  ],
+  "ep017.md": [
+   "drop junk: LETTER XVII",
+   "drop junk: B. d. S.",
+   "drop junk: Mr. PETER BALLING.",
+   "drop junk: me at",
+   "drop head: To the Very Learned and Prudent",
+   "drop head: My dear Friend",
+   "drop tail: Voorburg, 20 July 1664."
+  ],
+  "ep018.md": [
+   "drop junk: LETTER XVIII",
+   "drop junk: WILLIAM VAN BLYENBERGH",
+   "drop junk: as",
+   "drop junk: WILLIAM VAN BLYENBERGH.",
+   "drop junk: i45",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: Sir and Unknown Friend,"
+  ],
+  "ep019.md": [
+   "drop junk: LETTER XIX",
+   "drop junk: B. d. S.",
+   "drop junk: as",
+   "drop junk: B. de SPINOZA.",
+   "drop head: To the Very Learned and Prudent Mr. WILLIAM VAN BLYENBERGH.",
+   "drop head: Reply to the Preceding.",
+   "drop head: Sir and very welcome Friend,"
+  ],
+  "ep020.md": [
+   "drop junk: LETTER XX",
+   "drop junk: WILLIAM VAN BLYENBERGH",
+   "drop junk: i54",
+   "drop junk: But if",
+   "drop junk: we",
+   "drop editor/citation note: * The Dutch original misquotes : “ and perish in the service",
+   "drop junk: ■■",
+   "drop junk: And if",
+   "drop editor/citation note: * [Psalm xlii, i, z, misquoted.]",
+   "drop junk: I 7°",
+   "drop junk: WILLIAM VAN BLYENBERGH.",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: Reply to the Preceding.",
+   "drop head: Sir and worthy Friend,"
+  ],
+  "ep021.md": [
+   "drop junk: LETTER XXI",
+   "drop junk: B. d. S.",
+   "drop junk: Mr. WILLIAM VAN BLYENBERGH.",
+   "drop junk: me",
+   "drop junk: J 73",
+   "drop junk: TO BLYENBERGH 1665",
+   "drop junk: M",
+   "drop junk: TO BLYENBERGH 1665",
+   "drop junk: TO BLYENBERGH 1665",
+   "drop bracket: [Schiedam, 28 Jan . 1665.]",
+   "drop head: To the Very Learned and Eminent",
+   "drop head: Reply to the Preceding.",
+   "drop head: Sir and Friend"
+  ],
+  "ep022.md": [
+   "drop junk: LETTER XXI",
+   "drop junk: WILLIAM VAN BLYENBERGH",
+   "drop junk: or",
+   "drop junk: WILLIAM v. BLYENBERGH.",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: Reply to the Preceding.",
+   "drop head: Sir and Worthy Friend,",
+   "drop head: I received your letter of the 28 th January in",
+   "drop head: due course, but affairs other than my studies prevented",
+   "drop head: me from answering it sooner. And as your letter was"
+  ],
+  "ep023.md": [
+   "drop junk: LETTER XXIII",
+   "drop junk: B. d. S.",
+   "drop junk: WILLIAM VAN BLYENBERGH.",
+   "drop junk: as",
+   "drop junk: IQI",
+   "drop junk: B. de SPINOZA",
+   "drop head: To the Very Learned and Eminent",
+   "drop head: Reply to the Preceding.",
+   "drop head: Sir and Friend"
+  ],
+  "ep024.md": [
+   "drop junk: LETTER XXIV",
+   "drop junk: WILLIAM VAN BLYENBERGH",
+   "drop junk: N",
+   "drop junk: us",
+   "drop junk: WILLIAM VAN BLYENBERGH.",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: Reply to the \"Preceding.",
+   "drop head: Sir and Friend",
+   "drop tail: Per couverto .",
+   "drop tail: To Mr. Benedictus de Spinoza Staying in Voorburgh ."
+  ],
+  "ep025.md": [
+   "drop junk: LETTER XXV",
+   "drop junk: HENRY OLDENBURG",
+   "drop junk: HENRY OLDENBURG.",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: Very illustrious Sir and my dearest Friend,"
+  ],
+  "ep026.md": [
+   "drop junk: LETTER XXVI",
+   "drop junk: B. d. S.",
+   "drop junk: Mr. HENRY OLDENBURG.",
+   "drop bracket: [Reply to the Preceding .]",
+   "drop junk: i98",
+   "drop junk: TO OLDENBURG 1665",
+   "drop bracket: [Voorburg, May 1665.]",
+   "drop junk: B. d. S",
+   "drop head: To the Very Noble and Learned",
+   "drop head: Most honourable Friend,"
+  ],
+  "ep027.md": [
+   "drop junk: LETTER XXVII",
+   "drop junk: Mr. WILLIAM VAN BLYENBERGH.",
+   "drop junk: B. de SPINOZA.",
+   "drop junk: Pt.",
+   "drop head: To the Very Courteous and Honourable",
+   "drop head: Reply to Letter XXIV.",
+   "drop head: Sir and Friend",
+   "drop tail: Voorburg, 3 June 1665."
+  ],
+  "ep028.md": [
+   "drop junk: LETTER XXVIII B. d. S.",
+   "drop bracket: [Voorburg, June 1665.]",
+   "drop head: To the Very Learned and Expert Mr. JOHN BOUWMEESTER.",
+   "drop head: Excellent Friend,"
+  ],
+  "ep029.md": [
+   "drop junk: LETTER XXIX HENRY OLDENBURG",
+   "drop junk: H. O.",
+   "drop bracket: [London, September 1665.]",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: Excellent Sir, Most Honoured Friend,",
+   "drop tail: In Adam and Eve At the Hague."
+  ],
+  "ep030.md": [
+   "drop junk: LETTER XXX B. d. S.",
+   "drop bracket: [Voorburg, September or October 1665.]",
+   "drop head: To the Very Noble and Learned Mr. HENRY OLDENBURG.",
+   "drop head: Reply to the Preceding."
+  ],
+  "ep031.md": [
+   "drop junk: LETTER XXXI HENRY OLDENBURG",
+   "drop junk: HENRY OLDENBURG.",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: \\JSeply to the Preceding.)",
+   "drop head: Most excellent Sir, honoured Friend,",
+   "drop tail: Farewell and remember your most devoted London, 12 October 1"
+  ],
+  "ep032.md": [
+   "drop junk: LETTER XXXII B. d. S.",
+   "drop junk: 209 o",
+   "drop junk: B. de SPINOZA.",
+   "drop head: To the Very Noble and Learned Mr. HENRY OLDENBURG.",
+   "drop head: Reply to the Preceding.",
+   "drop head: Most noble Sir,"
+  ],
+  "ep033.md": [
+   "drop junk: LETTER XXXIII HENRY OLDENBURG",
+   "drop bracket: [Reply to the Preceding.]",
+   "drop junk: HENRY OLDENBURG.",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: Most Distinguished Sir, much honoured Friend,"
+  ],
+  "ep034.md": [
+   "drop junk: LETTER XXXIV B. n. S.",
+   "drop junk: Mr. JOHN HUDDE.",
+   "drop head: To the Highly Esteemed and Prudent",
+   "drop head: Most esteemed Sir,",
+   "drop tail: VooRBURG, 7 th January 1666."
+  ],
+  "ep035.md": [
+   "drop junk: LETTER XXXV B. d. S.",
+   "drop junk: Mr. JOHN HUDDE.",
+   "drop junk: B. d. S.",
+   "drop head: To the Highly Esteemed and Prudent",
+   "drop head: Most esteemed Sir,",
+   "drop tail: Voorburg, io th April 1666."
+  ],
+  "ep036.md": [
+   "drop junk: LETTER XXXVI B. d. S.",
+   "drop junk: Mr. JOHN HUDDE.",
+   "drop junk: 225 p",
+   "drop bracket: [Voorburg, about June 1666.]",
+   "drop head: To the Very Honourable and Prudent",
+   "drop head: Most honourable Sir,"
+  ],
+  "ep037.md": [
+   "drop junk: LETTER XXXVII B. d. S.",
+   "drop junk: BENED. de SPINOSA.",
+   "drop head: To the Very Learned and Expert Mr. JOHN BOUWMEESTER.",
+   "drop head: Most learned Sir, excellent Friend,"
+  ],
+  "ep038.md": [
+   "drop junk: LETTER XXXVIII B. d. S.",
+   "drop junk: Sir,",
+   "drop editor/citation note: * So the Latin version; the Dutch has “ chance.”",
+   "drop head: To the Very Illustrious Mr. JOHN VAN DER MEER.",
+   "drop tail: [Voorburg] i October 1666."
+  ],
+  "ep039.md": [
+   "drop junk: LETTER XXXIX B. d. S.",
+   "drop head: To the Very Courteous and Prudent Mr. JARIG JELLES.",
+   "drop head: Worthy Friend,",
+   "drop tail: Voorburg, 3 March 1667."
+  ],
+  "ep040.md": [
+   "drop junk: LETTER XL B. d. S.",
+   "drop junk: LETTER",
+   "drop junk: XL — TO JELLES 1667",
+   "drop junk: B. de S.",
+   "drop head: To the Very Courteous and Prudent Mr. JARIG JELLES.",
+   "drop head: Worthy Friend,"
+  ],
+  "ep041.md": [
+   "drop junk: LETTER XLI B. d. S.",
+   "drop junk: Sir,",
+   "drop junk: JELLES 1669",
+   "drop head: To the Very Courteous and Prudent Mr. JARIG JELLES.",
+   "drop tail: Voorburg, 5 September 1669."
+  ],
+  "ep042.md": [
+   "drop junk: LETTER XLII LAMBERT DE VELTHUYSEN, M.Dr.",
+   "drop junk: Mr. JACOB OSTENS.",
+   "drop junk: Q",
+   "drop editor/citation note: * *",
+   "drop junk: L. v. V.",
+   "drop head: To the Very Learned and Honoured",
+   "drop head: Most learned Sir,",
+   "drop tail: Utrecht, 24 Jan. 1671, Old Style."
+  ],
+  "ep043.md": [
+   "drop junk: LETTER XLIII B. d. S.",
+   "drop junk: Mr. JACOB OSTENS.",
+   "drop editor/citation note: *55",
+   "drop junk: 257 R",
+   "drop bracket: [The Hague, 'February 1671.]",
+   "drop head: To the Very Learned and Honoured",
+   "drop head: Most learned Sir,"
+  ],
+  "ep044.md": [
+   "drop junk: LETTER XLIV B. d. S.",
+   "drop head: To the Very Courteous and Prudent Mr. JARIG JELLES.",
+   "drop head: Worthy Friend,",
+   "drop head: When Professor.recently paid me a",
+   "drop tail: The Hague, 17 Feb. 1671.",
+   "drop tail: I conclude by assuring you that I am, etc."
+  ],
+  "ep045.md": [
+   "drop junk: LETTER XLV GOTTFRIED LEIBNIZ",
+   "drop editor/citation note: * From the Latin version.",
+   "drop junk: GOTTFRIED WILLIAM LEIBNIZ,",
+   "drop junk: AND VERY PROFOUND PHILOSOPHER,",
+   "drop head: To the Illustrious and Very Famous Mr. B. d. S.",
+   "drop head: Illustrious and most honourable Sir,",
+   "drop tail: To Mr. Spinosa, The very celebrated Doctor at Amsterdam. par"
+  ],
+  "ep046.md": [
+   "drop junk: LETTER XLVI B. d. S.",
+   "drop junk: B. DESPINOZA.",
+   "drop bracket: [Franco bis [Maintz]",
+   "drop junk: M",
+   "drop junk: C4",
+   "drop junk: w",
+   "drop junk: «",
+   "drop junk: a",
+   "drop junk: w",
+   "drop junk: o",
+   "drop junk: w",
+   "drop junk: »-«",
+   "drop head: To the Very Learned and Noble Mr. GOTTFRIED LEIBNIZ, Doctor ",
+   "drop head: Reply to the Preceding.",
+   "drop head: Most learned and Noble Sir,",
+   "drop tail: Coln] < Frankfort > Port."
+  ],
+  "ep047.md": [
+   "drop junk: LETTER XLVII J. LOUIS FABRITIUS",
+   "drop junk: J. LOUIS FABRITIUS,",
+   "manual drop: Professor in the University of Heidelberg, and Councillor to",
+   "drop head: To the Very Acute and Renowned Philosopher B. d. S.",
+   "drop head: Most renowned Sir,"
+  ],
+  "ep048.md": [
+   "drop junk: LETTER XLVIII B. d. S.",
+   "drop junk: B. d. S.",
+   "drop head: To the Very Honourable and Noble Mr. J. LOUIS FABRITIUS, Pro",
+   "drop head: Reply to the Preceding.",
+   "drop head: Most honourable Sir,"
+  ],
+  "ep048B.md": [
+   "dropped Hallmann report paragraphs 0..6"
+  ],
+  "ep049.md": [
+   "drop junk: LETTER XLIX B. d. S.",
+   "drop head: To the Very Illustrious Mr. JOHN GEORGE GRAEVIUS.",
+   "drop head: Most illustrious Sir,",
+   "drop tail: (•jsod }ijSiu",
+   "drop tail: Post.",
+   "drop tail: Mr. John George Graevius, Ordinary Professor of Rhetoric at ",
+   "drop tail: The Hague, 14 December 1673."
+  ],
+  "ep050.md": [
+   "drop junk: LETTER L B. d. S.",
+   "drop head: To the Very Courteous and Prudent Mr. JARIG JELLES.",
+   "drop head: Worthy Friend,",
+   "drop tail: The Hague, z June 1674."
+  ],
+  "ep051.md": [
+   "drop junk: LETTER LI HUGO BOXEL",
+   "drop junk: 27O",
+   "drop head: To the Very Acute Philosopher, B. d. S.",
+   "drop head: Most illustrious Sir,",
+   "drop tail: 14 September 1674."
+  ],
+  "ep052.md": [
+   "drop junk: LETTER LII B. d. S.",
+   "drop junk: Mr. HUGO BOXEL.",
+   "drop junk: Sir,",
+   "drop bracket: [The Hague, September 1674.]",
+   "drop head: To the Very Honourable and Prudent",
+   "drop head: Reply to the Preceding ."
+  ],
+  "ep053.md": [
+   "drop junk: LETTER LIII HUGO BOXEL",
+   "drop editor/citation note: * From the Latin version.",
+   "drop head: To the Very Acute Philosopher B. d. S.",
+   "drop head: Reply to the Preceding.",
+   "drop head: [Most acute Sir,] *"
+  ],
+  "ep054.md": [
+   "drop junk: LETTER LIV B. d. S.",
+   "drop junk: Mr. HUGO BOXEL.",
+   "drop junk: 27 s",
+   "drop bracket: [The Hague, September 1674.]",
+   "drop head: To the Very Honourable and Prudent",
+   "drop head: Reply to the Preceding.",
+   "drop head: Most honourable Sir,"
+  ],
+  "ep055.md": [
+   "drop junk: LETTER LV HUGO BOXEL",
+   "drop bracket: [September 1674.]",
+   "drop head: To the Very Acute Philosopher B. d. S.",
+   "drop head: Reply to the Preceding.",
+   "drop head: Most acute Sir,"
+  ],
+  "ep056.md": [
+   "drop junk: LETTER LVI B. d. S.",
+   "drop junk: Mr. HUGO BOXEL.",
+   "drop junk: 289 T",
+   "drop bracket: [The Hague, October 1674.]",
+   "drop junk: 29O",
+   "drop head: To the Very Honourable and Prudent",
+   "drop head: Reply to the Preceding.",
+   "drop head: Most honourable Sir,"
+  ],
+  "ep057.md": [
+   "drop junk: LETTER LVII",
+   "drop junk: EHRENFRIED WALTER VON TSCHIRNHAUS",
+   "drop junk: B. d. S.",
+   "drop junk: N. N.",
+   "drop head: To the Very Distinguished and Acute Philosopher",
+   "drop head: Excellent Sir,"
+  ],
+  "ep058.md": [
+   "drop junk: LETTER LVIII B. d. S.",
+   "drop junk: LETTER LVII 1 —TO SCHULLER 1674",
+   "drop bracket: [The Hague, October 1674.]",
+   "drop head: To the Very Learned and Expert Mr. G. H. SCHULLER.",
+   "drop head: Reply to the Preceding.",
+   "drop head: Most Expert Sir,"
+  ],
+  "ep059.md": [
+   "drop junk: LETTER LIX",
+   "drop junk: EHRENFRIED WALTER VON TSCHIRNHAUS",
+   "drop junk: B. d. S.",
+   "drop head: To the Very Distinguished and Acute Philosopher",
+   "drop head: Most distinguished Sir,",
+   "drop tail: 5 January 1675."
+  ],
+  "ep060.md": [
+   "drop junk: LETTER LX B. d. S.",
+   "drop junk: 3OO",
+   "drop bracket: [The Hague, January 1675.]",
+   "drop head: To the Very Noble and Learned Mr. EHRENFRIED WALTER VON TSCH",
+   "drop head: Reply to the Preceding.",
+   "drop head: Most Noble Sir,"
+  ],
+  "ep061.md": [
+   "drop junk: LETTER LXI HENRY OLDENBURG",
+   "drop junk: HENRY OLDENBURG.",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: Many greetings."
+  ],
+  "ep062.md": [
+   "drop junk: LETTER LXII HENRY OLDENBURG",
+   "drop junk: HENRY OLDENBURG.",
+   "drop head: To the Very Illustrious Mr. B. d. S."
+  ],
+  "ep063.md": [
+   "drop junk: LETTER LXIII G. H. SCHULLER",
+   "drop junk: B. d. S.",
+   "drop junk: 3°4",
+   "drop junk: G. H. SCHULLER.",
+   "drop head: To the Very Distinguished and Acute Philosopher",
+   "drop head: Most noble and distinguished Sir,",
+   "drop tail: Mr. a. Gent and J. Riew. dutifully greet you.",
+   "drop tail: Most noble Sir, Your very devoted Servant Amsterdam, 25 July"
+  ],
+  "ep064.md": [
+   "drop junk: LETTER LXIV B. d. S.",
+   "drop head: To the Very Learned and Expert Mr. G. H. SCHULLER.",
+   "drop head: Reply to the Preceding.",
+   "drop head: Most expert Sir,",
+   "drop tail: The Hague, 29 July 1675.",
+   "drop tail: Farewell, etc."
+  ],
+  "ep065.md": [
+   "drop junk: LETTER LXV",
+   "drop tail: London, iz August 1675."
+  ],
+  "ep066.md": [
+   "drop junk: LETTER LXVI B. d. S.",
+   "drop head: To the Very Noble and Learned Mr. EHRENFRIED WALTER VON TSCH",
+   "drop head: Reply to the Preceding.",
+   "drop head: Most Noble Sir,",
+   "drop tail: The Hague, 18 August 1675."
+  ],
+  "ep067.md": [
+   "drop junk: LETTER LXVII ALBERT BURGH",
+   "drop junk: 3*4",
+   "drop junk: 3U",
+   "drop head: To the Very Learned and Acute Mr. B. d. S.",
+   "drop head: Many greetings.",
+   "drop tail: Florence, 3 September 1675."
+  ],
+  "ep067A.md": [
+   "drop junk: LETTER LXVIIa",
+   "manual drop: A Letter of NICHOLAS STENO to the Reformer of the New Philos",
+   "drop junk: 3 I 2 3 4",
+   "drop junk: 33 °",
+   "drop bracket: [Florence, 1675.]"
+  ],
+  "ep068.md": [
+   "drop junk: LETTER LXVIII B. d. S.",
+   "drop bracket: [The Hague, September 1675.]",
+   "drop head: To the Very Noble and Learned Mr. HENRY OLDENBURG.",
+   "drop head: Reply to Letter LXII.",
+   "drop head: Most Noble and Illustrious Sir,"
+  ],
+  "ep069.md": [
+   "drop junk: LETTER LXIX B. d. S.",
+   "drop junk: B. de SPINOZA.",
+   "drop bracket: [The Hague, Autumn 1675.]",
+   "drop head: To the Very Learned Mr. LAMBERT VAN VELTHUYSEN.",
+   "drop head: Most distinguished and illustrious Sir,"
+  ],
+  "ep070.md": [
+   "drop junk: LETTER LXX G. H. SCHULLER, Med. Dr.",
+   "drop junk: CORRESPONDENCE OF",
+   "drop junk: SPINOZA",
+   "drop junk: G. H. SCHULLER.",
+   "drop head: To the Very Eminent and Acute Philosopher B. d. S.",
+   "drop head: Amsterdam, 14 November 1675.",
+   "drop head: Most learned and excellent Sir, most honoured Patron,"
+  ],
+  "ep071.md": [
+   "drop junk: LETTER LXXI HENRY OLDENBURG",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: Many greetings."
+  ],
+  "ep072.md": [
+   "drop junk: LETTER LXXII B. d. S.",
+   "drop bracket: [Reply to Letter LJW.]",
+   "drop junk: B. DESPINOZA.",
+   "drop junk: IN DE KoRTSTEEGH IN DE GESTOFEERDE HOET,",
+   "drop head: To the Very Learned and Expert Mr. G. H. SCHULLER.",
+   "drop head: Most experienced Sir, most honoured Friend,",
+   "drop tail: Mr. G. H. Schuller, Doctor of Medicine, t* Amsterdam."
+  ],
+  "ep073.md": [
+   "drop junk: LETTER LXXIII B. d. S.",
+   "drop bracket: [The Hague, November or December 1675.]",
+   "drop head: To the Very Noble and Learned Mr. HENRY OLDENBURG.",
+   "drop head: Keply to Letter LXXI.",
+   "drop head: Most Noble Sir,"
+  ],
+  "ep074.md": [
+   "drop junk: LETTER LXXIV HENRY OLDENBURG",
+   "drop head: To the Very Illustrious and Learned Mr. B. d. S.",
+   "drop head: Many greetings.",
+   "drop head: Reply to the Preceding.",
+   "drop tail: London, 16 December 1675."
+  ],
+  "ep075.md": [
+   "drop junk: LETTER LXXV B. d. S.",
+   "drop bracket: [The Hague, December 1675.]",
+   "drop head: To the Very Noble and Learned Mr. HENRY OLDENBURG.",
+   "drop head: Reply to the Preceding.",
+   "drop head: Most Noble Sir,"
+  ],
+  "ep076.md": [
+   "drop junk: LETTER LXXVI B. d. S.",
+   "drop junk: ALBERT BURGH.",
+   "drop junk: 353 2",
+   "drop bracket: [The Hague, December 1675.]",
+   "drop head: Sends Greetings to the Very Noble Young Man",
+   "drop head: Reply to Letter LXVII."
+  ],
+  "ep077.md": [
+   "drop junk: LETTER LXXVII HENRY OLDENBURG",
+   "drop junk: HENRY OLDENBURG.",
+   "drop head: To the Very Illustrious Mr. B. d. S.",
+   "drop head: ev vpaTTeiv .",
+   "drop head: Reply to Letter LXXV .",
+   "drop tail: London, 14 January 1676."
+  ],
+  "ep078.md": [
+   "drop junk: LETTER LXXVIII B. d. S.",
+   "drop junk: LETTER LX XVI 11 —TO OLDENBURG 1676",
+   "drop bracket: [The Hague, 7 February 1676.]",
+   "drop head: To the Very Noble and Learned Mr. HENRY OLDENBURG.",
+   "drop head: Reply to the Preceding.",
+   "drop head: Most Noble Sir,"
+  ],
+  "ep079.md": [
+   "drop junk: LETTER LXXIX HENRY OLDENBURG",
+   "drop head: To the Very Illustrious Mr. BENEDICT DE SPINOSA.",
+   "drop head: Many greetings.",
+   "drop head: \\Keply to the Preceding.]"
+  ],
+  "ep080.md": [
+   "drop junk: LETTER LXXX",
+   "drop junk: 2 May 1676."
+  ],
+  "ep081.md": [
+   "drop junk: LETTER LXXXI B. d. S.",
+   "drop head: To the Very Noble and Learned Mr. EHRENFRIED WALTER VON TSCH",
+   "drop head: Reply to the Preceding.",
+   "drop head: Most Noble Sir,",
+   "drop tail: The Hague, 5 May 1676."
+  ],
+  "ep082.md": [
+   "drop junk: LETTER LXXXII",
+   "drop tail: Paris, 23 June 1676.",
+   "drop tail: Farewell, etc."
+  ],
+  "ep083.md": [
+   "drop junk: LETTER LXXXIII B. d. S.",
+   "drop head: To the Very Noble and Learned Mr. EHRENFRIED WALTER VON TSCH",
+   "drop head: Reply to the Preceding.",
+   "drop head: Most Noble Sir,",
+   "drop tail: The Hague, 15 July 1676.",
+   "drop tail: Your B. d. S.",
+   "drop tail: And so, farewell, most Noble Sir, and continue to love, etc."
+  ],
+  "ep084.md": [
+   "drop junk: LETTER LXXXIV B. d. S.",
+   "drop bracket: [The Hague, 1676.]",
+   "drop junk: THE END.",
+   "drop head: To a Friend.",
+   "drop head: On the Potitical Treatise.",
+   "drop head: Dear Friend,"
+  ]
+ }
+}

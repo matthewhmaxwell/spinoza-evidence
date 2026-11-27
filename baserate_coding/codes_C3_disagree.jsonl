@@ -1,0 +1,47 @@
+{"code": "B0092", "act": "none", "confidence": "low", "note": "exhortation and warning, no evaluation of qualities"}
+{"code": "B0096", "act": "argument", "target": "third-party-person", "confidence": "low", "note": "calls the inference ludicrous"}
+{"code": "B0120", "act": "belittle", "target": "group", "strength": "mild", "confidence": "low", "note": "men boast, ignorant of causes"}
+{"code": "B0130", "act": "none", "confidence": "low"}
+{"code": "B0149", "act": "none", "confidence": "low"}
+{"code": "B0165", "act": "argument", "target": "group", "confidence": "moderate"}
+{"code": "B0220", "act": "none", "confidence": "moderate", "note": "reports another's ridicule of a matter"}
+{"code": "B0257", "act": "belittle", "target": "third-party-person", "strength": "mild", "confidence": "low", "note": "imputes self-serving motive"}
+{"code": "B0267", "act": "belittle", "target": "group", "strength": "mild", "confidence": "low", "note": "ungodly lack love of God"}
+{"code": "B0306", "act": "belittle", "target": "third-party-person", "strength": "marked", "confidence": "moderate", "note": "hypothetical derision with jeers"}
+{"code": "B0356", "act": "argument", "target": "group", "confidence": "moderate"}
+{"code": "B0418", "act": "belittle", "target": "group", "strength": "mild", "confidence": "low", "note": "quoted anecdote: 'seek so greedily'"}
+{"code": "B0425", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "moderate", "note": "'come to yourself'"}
+{"code": "B0456", "act": "belittle", "target": "group", "strength": "mild", "confidence": "low", "note": "sinners blinded by wickedness"}
+{"code": "B0472", "act": "argument", "target": "addressee", "confidence": "low", "note": "mocks the description, not the person"}
+{"code": "B0557", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "moderate", "note": "sarcasm; 'foolish like the multitude'"}
+{"code": "B0612", "act": "none", "confidence": "moderate"}
+{"code": "B0691", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B0755", "act": "argument", "target": "addressee", "confidence": "moderate", "note": "harsh but aimed at the philosophy"}
+{"code": "B0866", "act": "argument", "target": "addressee", "confidence": "low"}
+{"code": "B0867", "act": "belittle", "target": "group", "strength": "mild", "confidence": "moderate", "note": "collective blame of a people"}
+{"code": "B0921", "act": "belittle", "target": "group", "strength": "mild", "confidence": "moderate", "note": "church based on superstition"}
+{"code": "B0944", "act": "belittle", "target": "group", "strength": "mild", "confidence": "moderate", "note": "ordinary men badly educated"}
+{"code": "B0979", "act": "argument", "target": "third-party-person", "confidence": "low"}
+{"code": "B0991", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "moderate", "note": "has not grasped; pay attention"}
+{"code": "B1098", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1105", "act": "argument", "target": "group", "confidence": "moderate"}
+{"code": "B1152", "act": "returned", "target": "addressee", "confidence": "moderate", "note": "throws back charge of arrogance"}
+{"code": "B1282", "act": "none", "confidence": "low", "note": "conditional exposition"}
+{"code": "B1344", "act": "argument", "target": "third-party-person", "confidence": "low"}
+{"code": "B1438", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "moderate", "note": "ironic 'trifles and fancies'"}
+{"code": "B1500", "act": "argument", "target": "group", "confidence": "low"}
+{"code": "B1505", "act": "argument", "target": "group", "confidence": "moderate"}
+{"code": "B1508", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1521", "act": "belittle", "target": "group", "strength": "mild", "confidence": "moderate", "note": "jibe at fleet retiring to port"}
+{"code": "B1552", "act": "argument", "target": "group", "confidence": "low"}
+{"code": "B1562", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "low", "note": "conduct self-defeating"}
+{"code": "B1589", "act": "belittle", "target": "group", "strength": "mild", "confidence": "moderate", "note": "others impute childish, absurd views"}
+{"code": "B1591", "act": "self", "confidence": "moderate"}
+{"code": "B1646", "act": "affirm", "target": "addressee", "confidence": "low", "note": "encouraging; diffident more than right"}
+{"code": "B1684", "act": "belittle", "target": "group", "strength": "mild", "confidence": "moderate", "note": "chemists admit only what they touch"}
+{"code": "B1804", "act": "argument", "target": "group", "confidence": "low"}
+{"code": "B1919", "act": "belittle", "target": "addressee", "strength": "mild", "confidence": "low", "note": "friendly reproach for not visiting"}
+{"code": "B1921", "act": "argument", "target": "addressee", "confidence": "moderate"}
+{"code": "B1945", "act": "belittle", "target": "unclear", "strength": "mild", "confidence": "low", "note": "'some traitor or other'"}
+{"code": "B2065", "act": "belittle", "target": "group", "strength": "mild", "confidence": "moderate", "note": "'foolish and obstinate'"}
+{"code": "B2121", "act": "argument", "target": "group", "confidence": "moderate"}
