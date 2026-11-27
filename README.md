@@ -10,6 +10,8 @@ This deposit holds the evidence behind the printed notes of the book by Matthew 
 | `notes_discussion/chNN.md` | Longer discussion removed from printed notes (scholarly disputes, reasoning, translation comparisons), filed under the printed note number. |
 | `ledger.csv` | The evidence ledger: 1,228 entries, each a quotation or fact from a primary or early source, with source, date, tier (1 = Spinoza's own words … 4 = later report) and notes. |
 | `LEDGER_README.md`, `LEDGER_BRIEF.md` | How the ledger was built, tiered and checked. Paths in them refer to the author's working project and are kept for the record. |
+| `evidence_by_chapter.md` | The full Part III.4 of the book: for each chapter, its main claims, the evidence for each (letters, documents and ledger entries by L-number), source tiers, modern scholarship with its status, a firmness rating, and what cannot be known. The printed book keeps only the last of these. |
+| `timeline.md` | The full Part III.5: 137 dated rows, each with its source and the kind of evidence that carries it. The printed book gives a short chronology. |
 | `baserate_coding/` | The blind coding of all of Spinoza's letters and his correspondents' letters reported in the Introduction, Chapter 18 and Part III. |
 
 ## How to trace a printed note
