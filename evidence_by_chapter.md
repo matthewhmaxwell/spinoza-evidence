@@ -1,6 +1,6 @@
 # III.4 The Evidence Behind Each Chapter
 
-*The full version of Part III.4 of* To Understand, Not to Mock: The Life and Mind of Spinoza*. The printed book carries a shortened version. References to other sections (III.1, Chapter 3, and so on) are to the book.*
+The full version of Part III.4 of *To Understand, Not to Mock: The Life and Mind of Spinoza*. The printed book carries a shortened version. References to other sections (III.1, Chapter 3, and so on) are to the book.
 
 ## How to use this section
 

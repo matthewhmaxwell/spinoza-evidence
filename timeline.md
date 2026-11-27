@@ -1,6 +1,6 @@
 # III.5 Timeline
 
-*The full version of Part III.5 of* To Understand, Not to Mock: The Life and Mind of Spinoza*. The printed book carries a shortened version. References to other sections (III.1, Chapter 3, and so on) are to the book.*
+The full version of Part III.5 of *To Understand, Not to Mock: The Life and Mind of Spinoza*. The printed book carries a shortened version. References to other sections (III.1, Chapter 3, and so on) are to the book.
 
 This timeline condenses the 199-row timeline of the psychological profile to the dated events a reader of Part I is most likely to want, from his family's flight from Portugal to the papal ban on his works in 1679, with a few later dates for the sources the book relies on. Each row kept was checked against the chapters; where the chapters corrected the older timeline, the chapters' version is given.
 
