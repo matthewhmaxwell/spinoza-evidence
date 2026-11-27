@@ -275,7 +275,7 @@ Main sources: Letters 61, 62, 68, 69, 71–75, 77–79 (Part II, document 11); d
 
 **What cannot be known.** Whether waiting was necessary, or what a printed *Ethics* would have met; how Velthuysen moved from opponent to valued critic; whether Spinoza answered Oldenburg's last letter.
 
-## Chapter 15: Brainless Youth (September to December 1675)
+## Chapter 15: The Convert (September to December 1675)
 
 Main sources: Letters 67, 67A (Steno) and 76; Part II, document 12.
 
