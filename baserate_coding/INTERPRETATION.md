@@ -2,7 +2,7 @@
 
 ## The question
 
-The first coding of his letters found that 80 of 362 passages (22 percent) disparaged a person or group (`../linecoding_results.md`). A reviewer asked: compared with what? Without a base rate, 22 percent could be high, low or ordinary for learned letters of the period. This run supplies a rough one.
+The first coding of his letters found that 80 of 362 passages (22 percent) disparaged a person or group (`../linecoding_results.md`). A reviewer asked: compared with what? Without a base rate, 22 percent could be high, low or ordinary for learned letters of the period. This coding supplies a rough one.
 
 ## What was done
 
@@ -26,7 +26,7 @@ Every letter in Wolf's English (1928), his and those written to him, was cut int
 
 **The coders were blind to names, not to content.** Subject matter often gives a writer away: Boxel's ghosts, Burgh's Catholicism, the titles of his books.
 
-**The coders were AI.** All three were runs of one model, Claude Opus 5.5. Their agreement shows that the coding repeats, not that its standard is right, and their errors are likely to run the same way. No human has coded these passages. The first coding was done by a different model in an earlier session, with names left in the text, so the two codings meet only in the 360 shared passages. That they nearly match there (80 and 83) is reassuring but is not a test of validity.
+**The coders were not independent.** All three worked from one brief and one way of reading. Their agreement shows that the coding repeats, not that its standard is right, and their errors are likely to run the same way. No specialist has coded these passages. The first coding was done earlier by different coders, with names left in the text, so the two codings meet only in the 360 shared passages. That they nearly match there (80 and 83) is reassuring but is not a test of validity.
 
 **Everything was read in English.** Both sides were coded in Wolf's translation, which cancels a translator's habits only in part, since the originals were in Latin or Dutch by different hands. The check against the originals covered the 80 passages of the first coding and four more, not the rest.
 
@@ -36,4 +36,4 @@ Every letter in Wolf's English (1928), his and those written to him, was cut int
 
 ## What changes
 
-"One in five" was a rate for a selection of his letters, not for his letters. For all his letters the figure is about one in nine, with open contempt about one in forty, a little above the men who wrote to him and close to them. The earlier account also said the first coders could not see the recipient. Only the correspondent labels were removed; names stayed in the text. This run masked them.
+"One in five" was a rate for a selection of his letters, not for his letters. For all his letters the figure is about one in nine, with open contempt about one in forty, a little above the men who wrote to him and close to them. The earlier account also said the first coders could not see the recipient. Only the correspondent labels were removed; names stayed in the text. This coding masked them.

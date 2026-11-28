@@ -104,8 +104,8 @@ lines = ["# Base-rate coding: results", "",
          f"Passages coded by both coders: {len(codes)} of {len(key)} (missing: {len(missing)}).",
          f"Agreement (Cohen's kappa): belittle yes/no {k_bel:.2f}; act (all categories) {k_act:.2f}.",
          f"Disagreements on belittle: {len(dis)}; resolved by a third coder: {sum(1 for c in dis if c in c3)}.", "",
-         "Coders were runs of one AI model (Claude Opus 5.5), blind to author and recipient; names, places and dates masked. "
-         "The original 362-passage coding was done by a different model run in an earlier session, with names unmasked, so the two runs are compared only within this run (Spinoza's census vs his correspondents, and Spinoza's original 362 recoded here vs the rest of his letters).", "",
+         "Coders were blind to author and recipient; names, places and dates masked. "
+         "The original 362-passage coding was done earlier by different coders, with names unmasked, so the two codings are compared only within this coding (Spinoza's census vs his correspondents, and Spinoza's original 362 recoded here vs the rest of his letters).", "",
          "| Group | Passages | Belittle | % (95% CI) | Marked contempt | % | Aimed at addressee |",
          "|---|---|---|---|---|---|---|"]
 

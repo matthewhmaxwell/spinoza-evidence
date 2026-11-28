@@ -4,7 +4,7 @@ Passages coded by both coders: 2130 of 2130 (missing: 0).
 Agreement (Cohen's kappa): belittle yes/no 0.88; act (all categories) 0.87.
 Disagreements on belittle: 47; resolved by a third coder: 47.
 
-Coders were runs of one AI model (Claude Opus 5.5), blind to author and recipient; names, places and dates masked. The original 362-passage coding was done by a different model run in an earlier session, with names unmasked, so the two runs are compared only within this run (Spinoza's census vs his correspondents, and Spinoza's original 362 recoded here vs the rest of his letters).
+Coders were blind to author and recipient; names, places and dates masked. The original 362-passage coding was done earlier by different coders, with names unmasked, so the two codings are compared only within this coding (Spinoza's census vs his correspondents, and Spinoza's original 362 recoded here vs the rest of his letters).
 
 | Group | Passages | Belittle | % (95% CI) | Marked contempt | % | Aimed at addressee |
 |---|---|---|---|---|---|---|

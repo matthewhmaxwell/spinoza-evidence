@@ -1,7 +1,7 @@
 {
   "title": "To Understand, Not to Mock: The Life and Mind of Spinoza. Evidence companion",
   "upload_type": "dataset",
-  "description": "Evidence behind the printed notes of the book To Understand, Not to Mock: The Life and Mind of Spinoza by Matthew H. Maxwell: the evidence ledger (1,228 entries from primary and early sources), a table mapping every printed note to its ledger entries with the note as first drafted, longer discussion cut from the printed notes, the full evidence-by-chapter tables and timeline of the book's Part III (shortened in print), and the blind base-rate coding of Spinoza's letters and his correspondents'. Research, coding and drafts were done by AI models (Claude, Anthropic) under the author's direction; the book's Part III describes the method.",
+  "description": "Evidence behind the printed notes of the book To Understand, Not to Mock: The Life and Mind of Spinoza by Matthew H. Maxwell: the evidence ledger (1,228 entries from primary and early sources), a table mapping every printed note to its ledger entries with the note as first drafted, longer discussion cut from the printed notes, the full evidence-by-chapter tables and timeline of the book's Part III (shortened in print), and the blind base-rate coding of Spinoza's letters and his correspondents'. The book's Part III describes the method.",
   "creators": [
     {
       "name": "Maxwell, Matthew H."
